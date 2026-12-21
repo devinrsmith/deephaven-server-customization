@@ -1,6 +1,6 @@
 [versions]
 dagger = "2.61"
-deephaven = "43.1"
+deephaven = "43.3"
 logback = "1.6.8"
 
 # test versions
